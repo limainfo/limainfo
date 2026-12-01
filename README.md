@@ -36,8 +36,18 @@ Worked on scalable enterprise solutions using modern cloud-native architecture.
 ---
 
 ## 🎓 Education & Certifications
+🎓 Formação:
 
-### 🎓 MBA (In Progress) — Software Quality Management  
+• Pós em Soluções Low Code e Automações com IA — Anhanguera (2027)
+### 🎓 Postgraduate — Information Security (Completed)  
+📍 Universidade Pitágoras Unopar Anhanguera  
+📅 Sep 2025 — Jul 2027  
+
+### 🎓 Postgraduate — Information Security (Completed)  
+📍 Faculdade IMPACTA  
+📅 May 2026 — Feb 2027  
+
+### 🎓 MBA — Software Quality Management  
 📍 Universidade Pitágoras Unopar Anhanguera  
 📅 Feb 2026 — Dec 2026  
 
