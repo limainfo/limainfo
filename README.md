@@ -39,11 +39,11 @@ Worked on scalable enterprise solutions using modern cloud-native architecture.
 🎓 Formação:
 
 • Pós em Soluções Low Code e Automações com IA — Anhanguera (2027)
-### 🎓 Postgraduate — Information Security (Completed)  
+### 🎓 Postgraduate — Information Security (running)  
 📍 Universidade Pitágoras Unopar Anhanguera  
 📅 Sep 2025 — Jul 2027  
 
-### 🎓 Postgraduate — Information Security (Completed)  
+### 🎓 Postgraduate — Information Security (running)  
 📍 Faculdade IMPACTA  
 📅 May 2026 — Feb 2027  
 
